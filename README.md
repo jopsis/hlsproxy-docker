@@ -4,6 +4,10 @@ Docker container to run HLS Proxy Server, an HLS streaming server with restreami
 
 **[Documentación en Español](README_es.md)**
 
+[![Docker Pulls](https://img.shields.io/docker/pulls/jopsis/hlsproxy?logo=docker&label=Docker%20Pulls)](https://hub.docker.com/r/jopsis/hlsproxy)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/jopsis/hlsproxy-docker?logo=github&label=Release)](https://github.com/jopsis/hlsproxy-docker/releases/latest)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jopsis)
+
 ## Docker Hub Images
 
 Pre-built images are available at: **[https://hub.docker.com/r/jopsis/hlsproxy](https://hub.docker.com/r/jopsis/hlsproxy)**

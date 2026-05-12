@@ -4,6 +4,10 @@ Contenedor Docker para ejecutar HLS Proxy Server, un servidor de streaming HLS c
 
 **[English Documentation](README.md)**
 
+[![Docker Pulls](https://img.shields.io/docker/pulls/jopsis/hlsproxy?logo=docker&label=Docker%20Pulls)](https://hub.docker.com/r/jopsis/hlsproxy)
+[![GitHub release (latest by date)](https://img.shields.io/github/v/release/jopsis/hlsproxy-docker?logo=github&label=Release)](https://github.com/jopsis/hlsproxy-docker/releases/latest)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/jopsis)
+
 ## Imágenes Docker Hub
 
 Las imágenes pre-construidas están disponibles en: **[https://hub.docker.com/r/jopsis/hlsproxy](https://hub.docker.com/r/jopsis/hlsproxy)**
